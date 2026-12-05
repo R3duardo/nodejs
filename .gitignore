@@ -1,0 +1,10 @@
+# Variables de entorno
+.env
+
+# Dependencias
+node_modules/
+
+# Archivos temporales
+*.log
+llave.pem
+*.pem
